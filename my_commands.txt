@@ -1,0 +1,99 @@
+    1  chmod 400 ~/Downloads/practice_key01.pem
+    2  ls
+    3  pwd
+    4  ls
+    5  ls -ltr
+    6  cd ~
+    7  ls
+    8  pwd
+    9  cd ..
+   10  ls
+   11  cd babajide/
+   12  ls
+   13  cp /mnt/c/Users/Babajide/Downloads/practice_key01.pem ~/
+   14  ls
+   15  chmod 400 practice_key01.pem
+   16  pwd
+   17  ls -ltr
+   18  ls ~/
+   19  ls ~
+   20  ansible --version
+   21  sudo apt update
+   22  wsl -u root
+   23  sudo apt update && sudo apt install ansible -y
+   24  ansible localhost -m ping
+   25  mkdir ansible_test && cd ansible_test
+   26  nano my_first_playbook.yml
+   27  ansible-playbook my_first_playbook.yml
+   28  cat welcome.txt
+   29  ls
+   30  nano my_first_playbook.yml 
+   31  ansible --version
+   32  ls
+   33  ls ansible
+   34  ls ansible_test
+   35  ansible -i inventory all -m "shell" -a "touch devopsclass"
+   36  ssh -i "practice_key01.pem" ubuntu@34.245.3.164
+   37  exit
+   38  ssh -i "practice_key01.pem" ubuntu@52.208.71.255 
+   39  exit
+   40  ssh -i "practice_key01.pem" ubuntu@34.244.99.76
+   41  exir
+   42  exit
+   43  ssh -i "practice_key01.pem" ubuntu@18.201.187.136
+   44  ssh -i "practice_key01.pem" ubuntu@172.31.20.244
+   45  ssh -i "practice_key01.pem" ubuntu@54.78.224.20
+   46  ansible --version
+   47  ls
+   48  mv ansible_test/ ansible_lab
+   49  ls
+   50  cd ansible_lab/
+   51  aws sts get-caller-identity
+   52  ansible localhost -m ping
+   53  ls
+   54  cd ansible-bootcamp/
+   55  ls
+   56  cd ..
+   57  git config
+   58  git config --global user.name "Babajide"
+   59  git config --global user.email "akindelebabajidev@gmail.com"
+   60  git config --global init.defaultBranch main
+   61  git config --global init.defaultBranch
+   62  git config --list
+   63  cd ~
+   64  mkdir projects && cd projects
+   65  git clone https://github.com/jidavy/devops-portfolio.git
+   66  ls
+   67  cd devops-portfolio && ls -la
+   68  ls
+   69  cd devops-portfolio && ls -la
+   70  cd ~
+   71  cd devops-portfolio && ls -la
+   72  ls
+   73  cd projects/
+   74  ls
+   75  cd devops-portfolio && ls -la
+   76  nano README.md
+   77  cat README.md 
+   78  git status 
+   79  git add README.md 
+   80  git commit -m "feat: add about me and project checklist to README"
+   81  git log --oneline
+   82  cat README.md 
+   83  git push origin main
+   84  git remote set-url origin git@github.com:jidavy/devops-portfolio.git
+   85  git push origin main
+   86  ssh-keygen -t ed25519 -C "akindelebabajidev@gmail.com"
+   87  cat ~/.ssh/id_ed25519.pub
+   88  ssh -T git@github.com
+   89  git push origin main
+   90  cd ~/projects/devops-portfolio
+   91  git checkout -b add-project-folders
+   92  mkdir scripts docs
+   93  touch scripts/.gitkeep docs/.gitkeep
+   94  git add .
+   95  git commit -m "chore: add project folder structure"
+   96  git push -u origin add-project-folders
+   97  git checkout main
+   98  git pull origin main
+   99  history > my_commands.txt
