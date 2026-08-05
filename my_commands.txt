@@ -65,35 +65,84 @@
    65  git clone https://github.com/jidavy/devops-portfolio.git
    66  ls
    67  cd devops-portfolio && ls -la
-   68  ls
-   69  cd devops-portfolio && ls -la
-   70  cd ~
-   71  cd devops-portfolio && ls -la
-   72  ls
-   73  cd projects/
-   74  ls
-   75  cd devops-portfolio && ls -la
-   76  nano README.md
-   77  cat README.md 
-   78  git status 
-   79  git add README.md 
-   80  git commit -m "feat: add about me and project checklist to README"
-   81  git log --oneline
-   82  cat README.md 
-   83  git push origin main
-   84  git remote set-url origin git@github.com:jidavy/devops-portfolio.git
-   85  git push origin main
-   86  ssh-keygen -t ed25519 -C "akindelebabajidev@gmail.com"
-   87  cat ~/.ssh/id_ed25519.pub
-   88  ssh -T git@github.com
-   89  git push origin main
-   90  cd ~/projects/devops-portfolio
-   91  git checkout -b add-project-folders
-   92  mkdir scripts docs
-   93  touch scripts/.gitkeep docs/.gitkeep
-   94  git add .
-   95  git commit -m "chore: add project folder structure"
-   96  git push -u origin add-project-folders
-   97  git checkout main
-   98  git pull origin main
-   99  history > my_commands.txt
+   68  exit
+   69  ls
+   70  cd devops-portfolio && ls -la
+   71  cd ~
+   72  cd devops-portfolio && ls -la
+   73  ls
+   74  cd projects/
+   75  ls
+   76  cd devops-portfolio && ls -la
+   77  nano README.md
+   78  cat README.md 
+   79  git status 
+   80  git add README.md 
+   81  git commit -m "feat: add about me and project checklist to README"
+   82  git log --oneline
+   83  cat README.md 
+   84  git push origin main
+   85  git remote set-url origin git@github.com:jidavy/devops-portfolio.git
+   86  git push origin main
+   87  ssh-keygen -t ed25519 -C "akindelebabajidev@gmail.com"
+   88  cat ~/.ssh/id_ed25519.pub
+   89  ssh -T git@github.com
+   90  git push origin main
+   91  cd ~/projects/devops-portfolio
+   92  git checkout -b add-project-folders
+   93  mkdir scripts docs
+   94  touch scripts/.gitkeep docs/.gitkeep
+   95  git add .
+   96  git commit -m "chore: add project folder structure"
+   97  git push -u origin add-project-folders
+   98  git checkout main
+   99  git pull origin main
+  100  history > my_commands.txt
+  101  ls
+  102  cat my_commands.txt 
+  103* 
+  104  script terminal_session.txt
+  105  cat terminal_session.txt 
+  106  rm terminal_session.txt 
+  107  ls
+  108  exit
+  109  exit
+  110  ~/.ssh
+  111  ls
+  112* 
+  113  cd ~/.ssh
+  114  ls
+  115  cd ..
+  116  cp /mnt/c/Users/Babajide/Downloads/devops-key.pem ~/.ssh/
+  117  cd ~/.ssh
+  118  ls
+  119  cd ..
+  120  cp /mnt/c/Users/Babajide/Downloads/devops-keys.pem ~/.ssh/
+  121  ls -la ~/.ssh
+  122  chmod 400 ~/.ssh/devops-keys.pem 
+  123  ls -la ~/.ssh/devops-keys.pem 
+  124  ssh -i ~/.ssh/devops-keys.pem ubuntu@54.170.250.165
+  125  ls
+  126  cd projects/devops-portfolio/scripts/
+  127  nano setup-nginx.sh
+  128  chmod +x setup-nginx.sh
+  129  ./setup-nginx.sh
+  130  ssh -i ~/.ssh/devops-keys.pem ubuntu@54.170.250.165
+  131  cd ..
+  132  git checkout -b project-ec2-nginx
+  133  nano README.md 
+  134  git push -u origin project-ec2-nginx 
+  135  git branch
+  136  git status
+  137  ls -la scripts/
+  138  git add .
+  139  git commit -m "feat: add EC2 nginx deployment project"
+  140  git push
+  141  git checkout main
+  142  git pull origin main
+  143  git branch 
+  144  git branch -d project-ec2-nginx
+  145  git branch 
+  146  history
+  147  cat my_commands.txt 
+  148  history > my_commands.txt 
