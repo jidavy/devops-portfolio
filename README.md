@@ -9,7 +9,7 @@ This repo tracks my hands-on projects.
 ## Projects
 
 - [ ] Linux Server Hardening Script
-- [ ] AWS EC2 + Nginx Deployment
+- [X] AWS EC2 + Nginx Deployment
 - [X] Dockerized Web App <!-- check this box -->
 - [ ] CI/CD Pipeline with GitHub Actions
 - [ ] Kubernetes Local Deployment
@@ -26,3 +26,18 @@ This repo tracks my hands-on projects.
 **Tech:** AWS EC2, Ubuntu, Nginx, Bash, SSH
 
 **Live Demo:** http://54.170.250.165
+
+## Project 2: Dockerized Nginx Web App
+
+**What:** Containerized a static web app using Docker and pushed the image to Docker Hub.
+
+**How:**
+- Wrote a Dockerfile based on the official nginx:alpine image
+- Built a custom Docker image with a branded HTML page
+- Ran the container mapping host port 80 to container port 80
+- Pushed the image to Docker Hub for portability
+- Verified the container can be pulled and run on any Docker-enabled server
+
+**Tech:** Docker, Docker Hub, nginx, Linux
+
+**Docker Hub:** https://hub.docker.com/r/jidavy/my-nginx-app
