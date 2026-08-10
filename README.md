@@ -1,5 +1,4 @@
 # devops-portfolio
-# Do i look like i give A FUCK
 My Devops learning journey and projects
 
 ## About Me
